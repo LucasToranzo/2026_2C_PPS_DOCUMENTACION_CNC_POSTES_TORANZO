@@ -1,0 +1,18 @@
+# Archivos temporales de SolidWorks
+~$*
+*.SLDBAK
+*.swbak
+*.bak
+
+# Archivos de bloqueo y temporales de Office
+~$*.docx
+*.tmp
+
+# Archivos del sistema
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Comprimidos pesados (subir el contenido, no el .zip/.rar)
+*.zip
+*.rar

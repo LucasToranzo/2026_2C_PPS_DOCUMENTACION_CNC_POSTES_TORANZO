@@ -1,95 +1,46 @@
 ![Logo Institucional](https://github.com/JonatanBogadoUNLZ/PPS-Jonatan-Bogado/blob/9952aac097aca83a1aadfc26679fc7ec57369d82/LOGO%20AZUL%20HORIZONTAL%20-%20fondo%20transparente.png)
 
-# UNLZ — Facultad de Ingeniería (Plantilla de Proyecto)
-## Ingeniería Mecatrónica — README + estructura estándar
+# Relevamiento y documentación técnica de una máquina CNC para perforado de postes plásticos
 
-Este repositorio es una **PLANTILLA**.  
-Los estudiantes deben **usar este repo como base** (fork o “Use this template”) y **reemplazar los textos entre corchetes** `[ ... ]` con la información real de su proyecto.
+📄 **Informe de PPS:** [Informe_PPS_CNC_Postes_Toranzo.pdf](INFORMES/Informe_PPS_CNC_Postes_Toranzo.pdf)
 
----
+🎥 **Video de la máquina:** [https://youtube.com/shorts/TjBbxfzjxcI](https://youtube.com/shorts/TjBbxfzjxcI)
 
-## 📛 Naming del repositorio (OBLIGATORIO)
+**Tipo:** PPS
+**Año:** 2026 — **Cuatrimestre:** 2C
 
-El nombre del repositorio debe seguir este esquema:
+**Carrera:** Ingeniería Mecatrónica
 
-**`ANIO_CUATRIMESTRE_TIPO_PROYECTO_APELLIDOS`**
+**Materia / Curso:** Práctica Profesional Supervisada
 
-Donde:
-- **ANIO**: año de cursada (ej. `2026`)
-- **CUATRIMESTRE**: `1C` o `2C`
-- **TIPO**: `PPS` o `PF` (Proyecto Final)
-- **PROYECTO**: nombre corto *sin espacios* (recomendado: `kebab-case` o `CamelCase`)
-- **APELLIDOS**: apellidos de integrantes separados por `_` (sin tildes, sin ñ)
+**Docente / Cátedra:** Ing. Cristian Lukaszewicz (tutor académico)
 
-✅ Ejemplos:
-- `2026_1C_PPS_ComederoSmart_Salto_Vazquez`
-- `2026_2C_PF_MecaChess_Duarte_Diaz`
-- `2025_2C_PPS_Escaner3D_DalleRivePrieto_Labreniuk`
+**Tutor institucional:** Roberto Smith (Straplas)
 
-> Nota: GitHub **no permite** usar “/” en el nombre del repositorio.  
-> Por eso se usa **TIPO = PPS o PF** como campo separado.
+**Modalidad:** Empresa privada — Straplas, taller de operaciones
 
----
+**Autor/es:** TORANZO, Lucas Martín
 
-## 🧩 Cómo usar esta plantilla (estudiantes)
-
-0) **Crear el repo con el nombre correcto (OBLIGATORIO)**  
-   Esquema: `ANIO_CUATRIMESTRE_TIPO_PROYECTO_APELLIDOS`
-
-1) Crear tu repositorio desde esta plantilla:
-   - Opción A (recomendada): **Use this template** → Create a new repository  
-   - Opción B: **Fork**
-
-2) Editar este archivo `README.md` completando todos los campos `[ ... ]`.
-
-3) Subir archivos a las carpetas correspondientes:
-   - Código en `CODIGO/`
-   - Planos y esquemas en `PLANOS/`
-   - Fotos / videos en `MULTIMEDIA/`
-   - Datasheets en `DATASHEET/`
-   - Informes en `INFORMES/`
-
----
-
-## ✅ Checklist de entrega
-- [ ] Naming correcto del repo: `ANIO_CUATRIMESTRE_TIPO_PROYECTO_APELLIDOS`
-- [ ] Título, autores, materia, **tipo (PPS/PF)**, año y cuatrimestre completos
-- [ ] Brief completo (one-liner + pitch + problema + solución + alcance + estado)
-- [ ] Instrucciones de uso reproducibles (otro puede correrlo)
-- [ ] Lista de componentes con cantidades y modelos
-- [ ] Esquemáticos/planos adjuntos en `PLANOS/`
-- [ ] Fotos / video demostración en `MULTIMEDIA/`
-- [ ] Informe PDF en `INFORMES/` (si aplica)
-
----
-
-# [TÍTULO DEL PROYECTO]
-
-**Tipo:** [PPS | PF]  
-**Año:** [2026] — **Cuatrimestre:** [1C | 2C]  
-
-**Carrera:** Ingeniería Mecatrónica  
-**Materia / Curso:** [NOMBRE_DE_LA_MATERIA]  
-**Docente / Cátedra:** [NOMBRE_DOCENTE]  
-**Autor/es:** [APELLIDO, Nombre — Legajo] · [APELLIDO, Nombre — Legajo]
+![Vista general de la máquina](MULTIMEDIA/fotos/14_vista_general_maquina.jpg)
 
 ---
 
 ## Introducción / Objetivo
 
-**Contexto (2–4 líneas):**  
-[Describir contexto general y necesidad.]
+**Contexto:**
+Straplas fabrica postes de material plástico pensados para reemplazar los postes de madera que usa Telecentro en el tendido de su red en la vía pública. Para perforarlos, el taller de operaciones diseñó y armó una máquina CNC de casi 16 m de largo, construida con perfiles y chapas de recupero y con el control electrónico provisto por un proveedor externo.
 
-**Problema a resolver:**  
-[Describir el problema de forma concreta.]
+**Problema a resolver:**
+la máquina solo estaba definida por bocetos hechos a mano, sin cotas completas ni un modelo que reflejara la estructura tal como fue construida. Sin esa documentación es difícil mantenerla, reemplazar piezas o replicarla.
 
-**Objetivo general:**  
-[Qué logra el sistema.]
+**Objetivo general:**
+relevar la estructura real de la máquina, modelarla en SolidWorks y generar los planos que la documentan.
 
-**Objetivos específicos (opcional):**
-- [Objetivo 1]
-- [Objetivo 2]
-- [Objetivo 3]
+**Objetivos específicos:**
+- Medir en el taller la bancada, la estructura superior, las patas y las uniones.
+- Identificar los perfiles comerciales y los componentes normalizados utilizados.
+- Modelar las piezas y el ensamble completo en SolidWorks.
+- Generar los planos del bastidor, la estructura superior y el conjunto.
 
 ---
 
@@ -110,106 +61,112 @@ Donde:
 
 ## Brief
 
-**One-liner (1 frase):**  
-[Qué hace el proyecto + para quién + beneficio principal.]
+**One-liner:**
+documentación técnica completa (modelo 3D y planos) de una máquina CNC de 16 m que perfora postes plásticos, armada en el taller de Straplas a partir de bocetos a mano.
 
-**Elevator pitch (30 segundos):**  
-Este proyecto **[nombre del proyecto]** (tipo **[PPS/PF]**, **[AÑO] [CUATRIMESTRE]**) resuelve **[problema]** mediante **[solución]**.  
-Está orientado a **[público objetivo]** y permite **[beneficio medible]**.  
-Se implementa con **[tecnologías clave]** y se valida mediante **[pruebas/mediciones/demo]**.
+**Elevator pitch:**
+este proyecto (tipo **PPS**, **2026 2C**) resuelve **la falta de documentación de una máquina CNC construida en el taller** mediante **el relevamiento dimensional, el modelado 3D y la generación de planos normalizados**.
+Está orientado al **taller de operaciones de Straplas** y permite **mantener, reparar y replicar la máquina con información confiable**.
+Se implementa con **SolidWorks y normas IRAM de dibujo técnico** y se valida **contrastando los planos con la máquina real**.
 
 ### Problema
-- **Contexto:** [laboratorio / industria / hogar / aula / etc.]
-- **Dolor principal:** [qué falla / qué es lento / qué es costoso / qué es riesgoso]
-- **Impacto:** [tiempo, costo, errores, seguridad, calidad]
+- **Contexto:** taller de operaciones de una empresa que fabrica postes plásticos.
+- **Dolor principal:** la máquina se construyó con materiales de recupero a partir de bocetos a mano; no había planos ni modelo 3D.
+- **Impacto:** dificultad para mantenimiento, reemplazo de piezas, mejoras y réplicas.
 
 ### Solución propuesta
 - **Qué hace (features):**
-  - [Funcionalidad 1]
-  - [Funcionalidad 2]
-  - [Funcionalidad 3]
-- **Cómo lo hace (alto nivel):** [sensor → control → actuador → visualización]
-- **Valor diferencial:** [por qué es mejor / distinto]
+  - Modelo 3D en SolidWorks de la estructura real y del ensamble completo.
+  - Planos del bastidor, la estructura superior, el conjunto y un prototipo de un tramo de 3 m.
+  - Informe con la descripción de cada subconjunto y sus especificaciones.
+- **Cómo lo hace (alto nivel):** bocetos existentes → relevamiento en el taller → modelado 3D → planos → verificación contra la máquina.
+- **Valor diferencial:** documenta la máquina tal como fue construida, incluyendo los perfiles de recupero realmente usados.
 
 ### Alcance
 **Incluye:**
-- [X]
-- [Y]
+- Relevamiento y modelado de la estructura mecánica (bastidor, estructura superior, guías, cremallera, cabezal y contrapunto).
+- Planos en PDF y archivos de SolidWorks.
 
-**No incluye (por ahora):**
-- [A]
-- [B]
+**No incluye:**
+- El diseño del sistema de control electrónico, provisto e instalado por un proveedor externo.
 
 ### Estado del proyecto
-- **Madurez:** [idea / prototipo / MVP / validado]
-- **Qué funciona hoy:** [lista corta]
-- **Próximos pasos:** [lista corta]
+- **Madurez:** documentación terminada y verificada contra la máquina.
+- **Qué hay hoy:** modelo 3D completo, cuatro planos e informe final.
+- **Próximos pasos:** incorporar la documentación del sistema de control del proveedor.
 
 ### Demo rápida
-- **Video / GIF:** [link o ruta en MULTIMEDIA]
+- **Video:** [https://youtube.com/shorts/TjBbxfzjxcI](https://youtube.com/shorts/TjBbxfzjxcI)
+- **Fotos:** carpeta `MULTIMEDIA/fotos/`.
 - **Instrucciones express (2 minutos):**
-  1) [Paso 1]
-  2) [Paso 2]
-  3) [Paso 3]
+  1) Abrir el plano del conjunto: `PLANOS/04_Ensamblaje_Conjunto.pdf`.
+  2) Ver las fotos en `MULTIMEDIA/fotos/` para comparar con la máquina real.
+  3) Con SolidWorks, abrir `CAD/Modelos Nuevos/Ensamblaje Conjunto.SLDASM`.
 
 ---
 
 ## Descripción técnica
-[Explicación técnica del funcionamiento, decisiones de diseño y consideraciones.]
+
+La máquina tiene una configuración tipo pórtico de bancada larga. El poste se sujeta entre un cabezal y un contrapunto, y un carro se desplaza a lo largo de una estructura superior llevando el electrohusillo de perforado.
+
+- **Bastidor:** dos largueros de perfil UPN 120 sobre patas de perfil L 127 × 127 × 6,35 mm soldadas a chapas de base de 5 × 127 × 374 mm, con una separación de 2000 mm entre patas. Largo total 15 710 mm, ancho 1100 mm y altura de bancada 740 mm.
+- **Estructura superior:** viga reticulada de tubo 100 × 100 × 5 mm con soldadura de garganta a = 5 mm, sobre columnas de perfil L 80 × 80 × 6 mm.
+- **Eje X:** carro sobre guías lineales HIWIN HGR35R3000H (rieles de acero de 3000 mm montados en tramos), accionado por piñón y cremallera de módulo 3.
+- **Eje Z:** cabezal de perforado con tornillo de bolas sobre soportes BK15 / BF15.
+- **Eje A:** el cabezal gira el poste para perforar en distintas caras sin desmontarlo.
+- **Portacables:** bandeja de chapa plegada y cadena portacables que acompañan al carro.
+
+El relevamiento se hizo en el taller, módulo por módulo, para evitar que los errores de medición se acumularan a lo largo de los casi 16 m. Los perfiles de recupero se identificaron con su equivalente comercial. Primero se modeló un prototipo de un tramo de 3 m para definir la arquitectura del modelo y después la estructura completa.
+
+El detalle de cada subconjunto, las especificaciones y los desafíos del relevamiento están en el [informe](INFORMES/Informe_PPS_CNC_Postes_Toranzo.pdf).
 
 ---
 
 ## Arquitectura del sistema
 
-**Entradas (sensores / señales):**
-- [Sensor 1]
-- [Sensor 2]
+**Entradas:**
+- Programa de perforado en código G (ver `CODIGO/`).
+- Comandos del operario desde el tablero de control.
 
 **Procesamiento / Control:**
-- [Microcontrolador / PC / algoritmo / lógica]
+- Controlador CNC y drivers provistos por un proveedor externo.
 
-**Salidas (actuadores / señales):**
-- [Actuador 1]
-- [Actuador 2]
+**Salidas (actuadores):**
+- Eje X: servomotor HIWIN con reductor planetario PF115, piñón y cremallera.
+- Eje Z: tornillo de bolas.
+- Eje A: giro del poste en el cabezal (cuarto eje).
+- Electrohusillo ELTE TMPE4 con pinza ER32.
 
-**Interfaz (si aplica):**
-- [Pantalla / dashboard / app / web]
-
-> (Opcional) Insertar diagrama:
-![Diagrama de bloques](PLANOS/diagrama_bloques.png)
+**Interfaz:**
+- Tablero de control de la máquina.
 
 ---
 
 ## Instrucciones de uso
 
 ### Requisitos previos
-- [Software / IDE]
-- [Drivers / librerías]
-- [Hardware mínimo]
+- Visor de PDF para los planos.
+- SolidWorks para abrir los modelos 3D.
 
-### Instalación / Puesta en marcha
-1) [Clonar / descargar]
-2) [Instalar dependencias]
-3) [Cargar firmware / ejecutar]
-4) [Validar funcionamiento]
+### Puesta en marcha
+1) Clonar o descargar el repositorio.
+2) Abrir los planos desde `PLANOS/`.
+3) Para los modelos 3D, abrir en SolidWorks `CAD/Modelos Nuevos/Ensamblaje Conjunto.SLDASM`.
 
 ### Uso
-- **Modo normal:** [cómo se usa]
-- **Calibración (si aplica):** [pasos]
-- **Notas:** [cuidados, recomendaciones]
+- **Ensambles:** los archivos de `CAD/Modelos Nuevos/` usan piezas de `CAD/06-Straplas-proyecto15m/`. Las dos carpetas tienen que quedar una al lado de la otra y con esos nombres para que SolidWorks encuentre las referencias.
+- **Programa CNC:** `CODIGO/9MR300-M0-Telecentro.ngc` es el programa que usa la empresa para perforar los postes de Telecentro. Su funcionamiento se explica en `CODIGO/README.md`.
 
-### Troubleshooting (opcional)
-- **Problema:** [X] → **Solución:** [Y]
-- **Problema:** [X] → **Solución:** [Y]
+### Troubleshooting
+- **Problema:** SolidWorks no encuentra una pieza al abrir un ensamble. → **Solución:** verificar que no se haya renombrado ninguna carpeta de `CAD/`, o indicar la carpeta en *Herramientas > Opciones > Ubicaciones de archivos > Documentos referenciados*.
 
 ---
 
 ## Tecnologías utilizadas
-- **Robótica / Control:** [Arduino / ESP32 / Raspberry / etc.]
-- **Electrónica:** [sensores / drivers / etc.]
-- **Programación:** [C/C++ / Python / etc.]
-- **Plataformas / Tools:** [ROS / OpenCV / etc.]
-- **IA (si aplica):** [modelo / técnica]
+- **Diseño mecánico:** SolidWorks (piezas, ensambles y planos).
+- **Dibujo técnico:** normas IRAM (formatos, rótulo, escalas y acotación).
+- **Control de la máquina:** CNC de proveedor externo, programado en código G.
+- **Componentes normalizados:** guías lineales HIWIN, perfiles UPN y L.
 
 ---
 
@@ -217,47 +174,67 @@ Se implementa con **[tecnologías clave]** y se valida mediante **[pruebas/medic
 
 | Componente | Cantidad | Modelo / Especificación | Función |
 |---|---:|---|---|
-| [Componente 1] | [1] | [Modelo] | [Función] |
-| [Componente 2] | [2] | [Modelo] | [Función] |
-| [Componente 3] | [1] | [Modelo] | [Función] |
+| Largueros de bancada | 2 | Perfil UPN 120 | Soporte longitudinal del poste |
+| Patas | — | Perfil L 127 × 127 × 6,35 mm sobre chapa 5 × 127 × 374 mm | Apoyo del bastidor |
+| Columnas | — | Perfil L 80 × 80 × 6 mm | Soporte de la estructura superior |
+| Estructura superior | 1 | Tubo 100 × 100 × 5 mm | Viga portarriel |
+| Guías lineales | — | HIWIN HGR35R3000H | Guiado del eje X |
+| Patines | — | HIWIN HGW35CC | Carro sobre las guías |
+| Cremallera | — | Módulo 3, acero SAE 1045 rectificada | Transmisión del eje X |
+| Piñón | 1 | Engranaje recto módulo 3 | Transmisión del eje X |
+| Servomotor y reductor | 1 | HIWIN con reductor planetario PF115 L1-10 | Accionamiento del eje X |
+| Soportes de tornillo de bolas | 1 + 1 | BK15 / BF15 | Eje Z |
+| Electrohusillo | 1 | ELTE TMPE4 14/2, pinza ER32 | Perforado |
+| Cadena portacables | 1 | 370-100-70 | Conducción de cables del carro |
+| Cabezal y contrapunto | 1 + 1 | Punto cónico / contrapunto con volante | Sujeción y giro del poste |
 
 ---
 
 ## Esquemáticos / Planos
-- [Plano/Esquemático 1] → `PLANOS/[archivo]`
-- [Plano/Esquemático 2] → `PLANOS/[archivo]`
+- Ensamble preliminar, prototipo de un tramo de 3 m (A3, 1:50) → `PLANOS/01_Ensamble_Preliminar_Prototipo.pdf`
+- Bastidor (A3, 1:50) → `PLANOS/02_Bastidor.pdf`
+- Estructura superior (A4, 1:75) → `PLANOS/03_Estructura_Superior.pdf`
+- Ensamblaje conjunto (A2, 1:50) → `PLANOS/04_Ensamblaje_Conjunto.pdf`
+
+![Isométrica del ensamble](MULTIMEDIA/renders/isometrica_ensamblaje_conjunto.png)
 
 ---
 
 ## Fotos / Videos
-- Foto 1 → `MULTIMEDIA/[archivo]`
-- Foto 2 → `MULTIMEDIA/[archivo]`
-- Video demo → `MULTIMEDIA/[archivo]` o [link]
+- Video de la máquina → [https://youtube.com/shorts/TjBbxfzjxcI](https://youtube.com/shorts/TjBbxfzjxcI)
+- Vista general → `MULTIMEDIA/fotos/14_vista_general_maquina.jpg`
+- Cabezal → `MULTIMEDIA/fotos/17_cabezal_cuarto_eje.jpg`
+- Contrapunto → `MULTIMEDIA/fotos/16_contrapunto.jpg`
+- Pata del bastidor → `MULTIMEDIA/fotos/05_pata_perfiles_L_sobre_chapa_base.jpg`
+- Cremallera → `MULTIMEDIA/fotos/12_cremallera.jpg`
+
+| | |
+|---|---|
+| ![Cabezal](MULTIMEDIA/fotos/17_cabezal_cuarto_eje.jpg) | ![Contrapunto](MULTIMEDIA/fotos/16_contrapunto.jpg) |
+| ![Pata](MULTIMEDIA/fotos/05_pata_perfiles_L_sobre_chapa_base.jpg) | ![Cremallera](MULTIMEDIA/fotos/12_cremallera.jpg) |
 
 ---
 
 ## Estructura del repositorio
-- `CODIGO/` — Código fuente del proyecto.
-- `MULTIMEDIA/` — Imágenes y videos.
-- `PLANOS/` — Esquemáticos y diagramas.
-- `DATASHEET/` — Hojas de datos y especificaciones.
-- `INFORMES/` — Informes, Gantt, manuales, PDFs.
+- `CAD/` — Modelos de SolidWorks: `Modelos Nuevos/` (hechos en la PPS) y `06-Straplas-proyecto15m/` (modelos previos de la empresa que usan los ensambles).
+- `CODIGO/` — Programa CNC de perforado de postes.
+- `MULTIMEDIA/` — Fotos de la máquina y vistas del modelo 3D.
+- `PLANOS/` — Planos en PDF.
+- `DATASHEET/` — Hojas de datos de la cremallera, los engranajes y el electrohusillo.
+- `INFORMES/` — Informe final de la PPS.
 
 ---
 
 ## Autor
-**[APELLIDO, Nombre]** — [Legajo]  
-Contacto (opcional): [mail / LinkedIn]
+**TORANZO, Lucas Martín**
 
 ---
 
 ## Licencia
-[Definir según la cátedra: MIT / uso académico / etc.]
+Uso académico. Los modelos de la carpeta `CAD/06-Straplas-proyecto15m/` y el programa CNC pertenecen a Straplas.
 
 ---
 
 ## About (descripción corta del repositorio)
 
-Usar este texto (o similar) en el campo **About** de GitHub:
-
-**[PPS | PF] — [Proyecto] — FI-UNLZ — [2026] [1C|2C] — [Apellido1, Apellido2]**
+**PPS — Documentación CNC postes plásticos — FI-UNLZ — 2026 2C — Toranzo**
