@@ -15,7 +15,7 @@
 
 **Docente / Cátedra:** Ing. Cristian Lukaszewicz (tutor académico)
 
-**Tutor institucional:** Roberto Smith (Straplas)
+**Tutor institucional:** Roberto Smith
 
 **Modalidad:** Empresa privada — Straplas, taller de operaciones
 
